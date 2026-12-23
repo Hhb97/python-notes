@@ -1,0 +1,7 @@
+# 运行正文代码所需的第三方包（tools/check_code.py）
+numpy==2.2.3
+pandas==2.2.3
+pydantic==2.13.4
+fastapi==0.140.0
+httpx==0.28.1
+pytest==8.3.3
